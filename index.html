@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Melky Sinun | Portfolio</title>
+    <link rel="icon" type="image/jpeg" href="assets/profile.jpeg">
+    <meta property="og:title" content="Melky Sinun Usen | Portfolio">
+    <meta property="og:description" content="Backend & Flutter Developer Portfolio">
+    <meta property="og:image" content="assets/profile.jpeg">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Devicon for Tech Icons -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+
+    <div class="bg-blur"></div>
+
+    <nav>
+        <div class="logo">Portofolio</div>
+        
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul id="nav-links">
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="#project" onclick="toggleMenu()">Projects</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-glow"></div>
+
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-right">
+                <h1>Melky Sinun Usen</h1>
+                <span id="typing"></span>
+                <p>
+                    Backend Developer & Flutter Developer
+                    yang berfokus pada pengembangan REST API,
+                    aplikasi web modern, dan mobile application.
+                </p>
+
+                <div class="buttons">
+                    <a href="#project" class="btn-primary">
+                        View Projects
+                    </a>
+                    <a href="javascript:void(0)" onclick="openCVModal()" class="btn-secondary">
+                        View CV
+                    </a>
+                    <a href="https://github.com/youngkyy" target="_blank" class="btn-secondary">
+                        Github
+                    </a>
+                </div>
+
+                <div class="hero-stats"
+                    style="display: flex; gap: 40px; margin-top: 50px; border-top: 1px solid rgba(250,204,21,0.2); padding-top: 30px;">
+                    <div>
+                        <h3 style="color: #facc15; font-size: 36px; margin-bottom: 5px;">1+</h3>
+                        <p style="font-size: 14px; margin:0; color: #9ca3af;">Years Exp.</p>
+                    </div>
+                    <div>
+                        <h3 style="color: #facc15; font-size: 36px; margin-bottom: 5px;">5+</h3>
+                        <p style="font-size: 14px; margin:0; color: #9ca3af;">Projects</p>
+                    </div>
+                    <div>
+                        <h3 style="color: #facc15; font-size: 36px; margin-bottom: 5px;">100%</h3>
+                        <p style="font-size: 14px; margin:0; color: #9ca3af;">Commitment</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image" data-aos="fade-left">
+                <img src="assets/profile.jpeg"
+                    alt="Melky"
+                    class="profile-pic">
+            </div>
+        </div>
+
+        <div class="scroll-down" style="position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); text-align: center; color: #9ca3af; animation: bounce 2s infinite;">
+            <p style="font-size: 14px; margin-bottom: 5px;">Scroll Down</p>
+            <i class="fa-solid fa-chevron-down" style="color: #facc15; font-size: 20px;"></i>
+        </div>
+        <style>
+            @keyframes bounce {
+              0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+              40% { transform: translateY(-10px); }
+              60% { transform: translateY(-5px); }
+            }
+        </style>
+    </section>
+
+    <section id="about" data-aos="fade-up">
+        <div class="section-container" style="max-width: 1100px; margin: 0 auto; width: 100%;">
+            <h2 style="text-align: center;">About Me</h2>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="glass-card">
+                    <h3 style="color: #facc15; margin-bottom: 15px; font-size: 24px;">Who am I?</h3>
+                    <p>
+                        Fresh Graduate Informatika yang memiliki minat kuat dalam
+                        pengembangan aplikasi mobile dan web. Berpengalaman
+                        mengembangkan REST API menggunakan Flask dan MySQL,
+                        serta membangun aplikasi menggunakan Flutter dan Firebase.
+                        Saya terbiasa menggunakan Git dan GitHub dalam
+                        pengelolaan proyek kolaboratif.
+                    </p>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="color: #facc15; margin-bottom: 15px; font-size: 24px;">Quick Facts</h3>
+                    <ul style="list-style: none; color: #9ca3af; line-height: 2.2;">
+                        <li><i class="fa-solid fa-graduation-cap" style="width: 25px; color: #facc15;"></i> Teknik
+                            Informatika</li>
+                        <li><i class="fa-solid fa-code" style="width: 25px; color: #facc15;"></i> Backend & Mobile Dev
+                        </li>
+                        <li><i class="fa-solid fa-location-dot" style="width: 25px; color: #facc15;"></i> Indonesia</li>
+                        <li><i class="fa-solid fa-language" style="width: 25px; color: #facc15;"></i> ID, EN</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="skills">
+        <div class="section-container" style="max-width: 1100px; margin: 0 auto; width: 100%;">
+            <h2 data-aos="fade-up" style="text-align: center;">Tech Stack</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="0"><i class="devicon-flutter-plain"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>Flutter</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="50"><i class="fa-solid fa-fire"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>Firebase</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"><i class="fa-brands fa-python"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>Python</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="150"><i class="fa-solid fa-pepper-hot"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>Flask</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"><i class="fa-solid fa-database"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>MySQL</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="250"><i class="fa-brands fa-git-alt"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>Git</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="300"><i class="fa-brands fa-github"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>Github</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="350"><i class="fa-brands fa-html5"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>HTML</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="400"><i class="fa-brands fa-css3-alt"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>CSS</div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="450"><i class="fa-brands fa-js"
+                        style="color: #facc15; font-size: 32px; margin-bottom: 12px; display: block;"></i>JavaScript
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="project">
+        <div class="section-container" style="max-width: 1100px; margin: 0 auto; width: 100%;">
+            <h2 data-aos="fade-up" style="text-align: center;">
+                Featured Projects
+            </h2>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="flip-left">
+                    <img src="/home/dulcoon/.gemini/antigravity-ide/brain/dc23ca94-7a78-4ac9-ad47-ed78d17a4a14/vibescreen_mockup_1781383645146.png" alt="VibeScreen Mockup">
+                    <div class="project-info">
+
+                        <h3>VibeScreen</h3>
+
+                        <p>
+                            Sistem berbasis web yang dikembangkan sebagai
+                            bagian dari pengembangan tugas akhir.
+                        </p>
+
+                        <span>Frontend • Backend • MySQL</span>
+
+                        <div style="margin-top: 20px; display: flex; gap: 10px;">
+                            <a href="#" class="btn-secondary" style="padding: 8px 15px; font-size: 14px;"><i
+                                    class="fa-solid fa-link"></i> Live Demo</a>
+                            <a href="#" class="btn-secondary" style="padding: 8px 15px; font-size: 14px;"><i
+                                    class="fa-brands fa-github"></i> Code</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="flip-left" data-aos-delay="100">
+                    <img src="/home/dulcoon/.gemini/antigravity-ide/brain/dc23ca94-7a78-4ac9-ad47-ed78d17a4a14/flutter_app_mockup_1781383657362.png" alt="Flutter App Mockup">
+                    <div class="project-info">
+
+                        <h3>Flutter Firebase</h3>
+
+                        <p>
+                            Aplikasi mobile menggunakan Flutter
+                            dengan integrasi Firebase Authentication
+                            dan Firestore.
+                        </p>
+
+                        <span>Flutter • Firebase</span>
+
+                        <div style="margin-top: 20px; display: flex; gap: 10px;">
+                            <a href="#" class="btn-secondary" style="padding: 8px 15px; font-size: 14px;"><i
+                                    class="fa-brands fa-github"></i> Code</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+
+                    <img src="/home/dulcoon/.gemini/antigravity-ide/brain/dc23ca94-7a78-4ac9-ad47-ed78d17a4a14/kasir_pos_mockup_1781383672717.png" style="width: 100%; height: 200px; object-fit: cover;">
+
+                    <div class="project-info">
+
+                        <h3>Kasir Sembako</h3>
+
+                        <p>
+                            Sistem POS (Point of Sales) untuk kasir toko sembako.
+                            Mempermudah pencatatan stok dan transaksi.
+                        </p>
+
+                        <span>Flask • MySQL • Bootstrap</span>
+
+                        <div style="margin-top: 20px; display: flex; gap: 10px;">
+                            <a href="#" class="btn-secondary" style="padding: 8px 15px; font-size: 14px;"><i class="fa-brands fa-github"></i> Code</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" data-aos="fade-up">
+        <div class="section-container" style="max-width: 1100px; margin: 0 auto; width: 100%;">
+            <h2 style="text-align: center;">Contact</h2>
+
+            <div class="contact-wrapper" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; margin-top: 40px;">
+                
+                <div class="contact-info" style="text-align: left;">
+                    <h3 style="color: #facc15; font-size: 28px; margin-bottom: 20px;">Let's Connect!</h3>
+                    <p style="color: #9ca3af; line-height: 1.8; margin-bottom: 30px;">
+                        Tertarik untuk berkolaborasi, bekerja sama, atau sekadar memiliki pertanyaan? 
+                        Jangan ragu untuk menghubungi saya melalui formulir di samping atau tautan di bawah ini.
+                    </p>
+                    
+                    <div class="contact-box" style="justify-content: flex-start; margin-bottom: 20px;">
+                        <a href="https://instagram.com/melkysinun" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                        <a href="https://github.com/youngkyy" target="_blank"><i class="fa-brands fa-github"></i> Github</a>
+                        <a href="https://www.linkedin.com/in/melky-sinun-usen-73028a3b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="https://formspree.io/f/mrevonjd" method="POST" class="glass-card" style="padding: 30px;">
+                        <div style="margin-bottom: 20px; text-align: left;">
+                            <label style="color: #f3f4f6; display: block; margin-bottom: 8px;">Name</label>
+                            <input type="text" name="name" required class="form-input" placeholder="Your Name">
+                        </div>
+                        <div style="margin-bottom: 20px; text-align: left;">
+                            <label style="color: #f3f4f6; display: block; margin-bottom: 8px;">Email</label>
+                            <input type="email" name="email" required class="form-input" placeholder="your.email@example.com">
+                        </div>
+                        <div style="margin-bottom: 20px; text-align: left;">
+                            <label style="color: #f3f4f6; display: block; margin-bottom: 8px;">Message</label>
+                            <textarea name="message" rows="4" required class="form-input" placeholder="How can I help you?" style="resize: vertical;"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%; cursor: pointer;">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Melky Sinun. All Rights Reserved.
+    </footer>
+
+    <div id="cvModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeCVModal()">&times;</span>
+            <iframe src="assets/CV_Melky Sinun Usen.pdf" width="100%" style="border: none; border-radius: 10px;"></iframe>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            let navLinks = document.getElementById("nav-links");
+            navLinks.classList.toggle("active");
+            let icon = document.querySelector(".hamburger i");
+            if(navLinks.classList.contains("active")){
+                icon.classList.remove("fa-bars");
+                icon.classList.add("fa-xmark");
+            } else {
+                icon.classList.remove("fa-xmark");
+                icon.classList.add("fa-bars");
+            }
+        }
+
+        function openCVModal() {
+            document.getElementById("cvModal").style.display = "block";
+        }
+        function closeCVModal() {
+            document.getElementById("cvModal").style.display = "none";
+        }
+        window.onclick = function(event) {
+            let modal = document.getElementById("cvModal");
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
